@@ -6,5 +6,3 @@ Diseño y desarrollo.
 Tecnologias utilizadas
 HTML5
 CSS3
-Autora
-Hanna
